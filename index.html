@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#f8f4ec" />
+    <meta name="description" content="一封认真又可爱的互动约会邀请" />
+    <title>Dating with me~</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="date-app">
+      <section class="stage" aria-label="互动约会邀请">
+        <span class="paper-sticker sticker-flower" aria-hidden="true">✿</span>
+        <span class="paper-sticker sticker-heart" aria-hidden="true">♥</span>
+        <span class="paper-sticker sticker-star" aria-hidden="true">✦</span>
+
+        <article id="card" class="invitation-card"></article>
+        <div id="progress" class="progress-hearts" aria-label="约会邀请进度"></div>
+      </section>
+      <p id="liveStatus" class="sr-only" aria-live="polite"></p>
+    </main>
+
+    <script src="app-core.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
